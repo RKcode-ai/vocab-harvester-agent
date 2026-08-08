@@ -1,5 +1,6 @@
 # German Vocab Harvester
 
+https://github.com/user-attachments/assets/274b091f-10c9-42a1-8966-9f9636c5dfdd
 ![This is the image of the extension](vocab-harvester.png)
 
 An open-source Chrome Extension that instantly extracts A2-level German vocabulary from any webpage and syncs it directly to your local Anki database using AI.
