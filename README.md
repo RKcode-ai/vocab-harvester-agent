@@ -47,3 +47,5 @@ Whether you want to adapt this for Spanish, implement OpenAI support, or improve
 
 ## 👤 About the Developer
 This project was built to solve a genuine problem: accelerating language learning while balancing a rigorous academic schedule. As a first-generation computer science student studying abroad in Germany, I needed a way to seamlessly turn daily reading into actionable study material. Drawing on my background in photography, I prioritized a clean, visually balanced interface that keeps the focus entirely on the learning experience without unnecessary clutter.
+
+[Read our Privacy Policy](https://rkcode-ai.github.io/vocab-harvester-agent/PRIVACY.html)
