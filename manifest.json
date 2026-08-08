@@ -3,6 +3,12 @@
   "name": "German Vocab Harvester",
   "version": "1.0",
   "description": "Extracts A2 German vocabulary from the current tab using AI.",
+
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+
   "permissions": [
     "activeTab",
     "scripting",
@@ -20,7 +26,11 @@
   ],
   "options_page": "options.html",
   "action": {
-    "default_popup": "popup.html"
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
   },
   "background": {
     "service_worker": "background.js"
