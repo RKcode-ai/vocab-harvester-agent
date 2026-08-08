@@ -2,16 +2,12 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
   if (request.action === "PROCESS_TEXT") {
     (async () => {
       try {
-        // Fetch the API key from Chrome storage
         const storage = await chrome.storage.local.get(['groqApiKey']);
         const apiKey = storage.groqApiKey;
         
-        // If the user hasn't set a key yet, stop and tell them to do it
         if (!apiKey) {
           throw new Error("No API key found. Right-click the extension icon and select 'Options' to add it.");
         }
-
-        // Pass the retrieved key into our Groq function
         const cards = await fetchVocabFromGroq(request.text, apiKey);
         await pushToAnki(cards);
         sendResponse({ status: "success", count: cards.length });
